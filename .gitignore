@@ -1,0 +1,36 @@
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+
+# User-specific configuration
+appsettings.Development.json
+secrets.json
+
+# NuGet packages
+*.nupkg
+.nuget/
+
+# Test results
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+
+# Operating system files
+.DS_Store
+Thumbs.db
